@@ -114,7 +114,7 @@ footer{background:var(--night);color:#cdbba5;padding:2.5rem 1rem calc(2.5rem + e
 <div class="wrap" id="visit"><h2>Visit us</h2><div class="visit"><div>
 <h3>Address</h3><address>3655 St. Clair Ave E<br>Toronto, Ontario<br>At Midland</address><p><a href="https://www.google.com/maps/search/?api=1&query=3655+St+Clair+Ave+E+Toronto" target="_blank" rel="noopener">Get directions in Google Maps</a></p>
 <h3>Phone</h3><p><a href="tel:+14165361806">416-536-1806</a></p><h3>Hours</h3><p>Please call us for today’s hours.</p></div>
-<form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot"><h3>Send us a message</h3><input type="hidden" name="form-name" value="contact"><p hidden><label>Leave empty <input name="bot"></label></p>
+<form name="contact" method="POST" action="https://api.web3forms.com/submit"><h3>Send us a message</h3><input type="hidden" name="access_key" value="4e6f5058-8e54-4244-be87-9bcd5e93853c"><input type="hidden" name="subject" value="New message from the website"><p hidden><label>Leave unchecked <input type="checkbox" name="botcheck"></label></p>
 <label>Your name<input name="name" required autocomplete="name"></label><label>Email<input type="email" name="email" required autocomplete="email"></label><label>Message<textarea name="message" rows="4" required></textarea></label>
 <button class="btn" type="submit">Send message</button></form></div></div>
 </main>
